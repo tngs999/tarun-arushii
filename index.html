@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarun ❤️ Arushi</title>
+  <style>
+    body {
+      background: #ff4d6d;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 100px;
+      font-size: 2.5rem;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      margin: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: #28a745;
+      color: white;
+    }
+
+    #no {
+      background: #dc3545;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Arushi, will you be mine forever? 💖</h1>
+
+<button id="yes">Yes 😍</button>
+<button id="no">No 😜</button>
+
+<script>
+  const noBtn = document.getElementById("no");
+
+  noBtn.addEventListener("mouseover", () => {
+    noBtn.style.top = Math.random() * window.innerHeight + "px";
+    noBtn.style.left = Math.random() * window.innerWidth + "px";
+  });
+
+  document.getElementById("yes").onclick = () => {
+    document.body.innerHTML = "<h1>Yay! 💕 Love You Arushi 😘<br>- Tarun</h1>";
+  };
+</script>
+
+</body>
+</html>
